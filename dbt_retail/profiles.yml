@@ -1,0 +1,12 @@
+retail_warehouse:
+  outputs:
+    dev:
+      type: postgres
+      host: postgres-dw
+      user: dw_admin
+      pass: dw_pass
+      port: 5432
+      dbname: retail_dw
+      schema: public
+      threads: 4
+  target: dev

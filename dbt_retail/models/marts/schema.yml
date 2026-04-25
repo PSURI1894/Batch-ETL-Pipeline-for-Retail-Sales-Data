@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: fact_sales_transaction
+    tests:
+      - unique:
+          column_name: transaction_key

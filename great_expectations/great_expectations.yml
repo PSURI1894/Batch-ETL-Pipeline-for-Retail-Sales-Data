@@ -1,0 +1,11 @@
+config_version: 3.0
+datasources:
+  postgres_dw:
+    class_name: Datasource
+    execution_engine:
+      class_name: SqlAlchemyExecutionEngine
+      connection_string: postgresql://dw_admin:dw_pass@postgres-dw:5432/retail_dw
+    data_connectors:
+      default_inferred_data_connector:
+        class_name: InferredAssetSqlDataConnector
+        include_schema_name: true

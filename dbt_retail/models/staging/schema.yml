@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: staging_sources
+    schema: staging
+    tables:
+      - name: stg_postgres_customers
+      - name: stg_postgres_products
+      - name: stg_postgres_stores
+      - name: stg_postgres_orders
+      - name: stg_postgres_order_items
+      - name: stg_csv_inventory
+      - name: stg_api_online_orders
+# models documentation keys
