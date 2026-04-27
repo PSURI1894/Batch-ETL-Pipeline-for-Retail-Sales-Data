@@ -29,6 +29,3 @@ VALUES
 ('postgres', 'order_items', '1970-01-01 00:00:00+00'),
 ('api', 'online_orders', '1970-01-01 00:00:00+00')
 ON CONFLICT DO NOTHING;
-
--- High watermark storage procedures
-    
