@@ -35,9 +35,3 @@ def get_orders(
 @app.get("/api/v1/health")
 def health():
     return {"status": "healthy", "timestamp": datetime.now().isoformat()}
-
-# Pagination and page bounds updates
-    
-
-# Rate limiting simulator configurations
-    
