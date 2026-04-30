@@ -34,7 +34,3 @@ def extract_table(table_name, watermark_col='updated_at'):
 
 if __name__ == '__main__':
     extract_table('customers')
-
-# Added field configuration structures and schema mapping
-    
-# Engine dispose configuration
