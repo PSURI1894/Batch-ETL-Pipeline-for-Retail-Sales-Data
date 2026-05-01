@@ -22,5 +22,3 @@ def extract_inventory_csv(csv_path):
 
 if __name__ == '__main__':
     extract_inventory_csv("inventory_snapshot.csv")
-# Quote character splits resolution fix
-# Chardet decoding validation check block
