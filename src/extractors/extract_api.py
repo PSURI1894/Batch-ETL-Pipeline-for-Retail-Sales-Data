@@ -46,5 +46,3 @@ def extract_api_orders():
 
 if __name__ == '__main__':
     extract_api_orders()
-# Fixed API empty cursor resolution bug
-# Increased timeout settings
