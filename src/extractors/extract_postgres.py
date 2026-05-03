@@ -37,3 +37,4 @@ if __name__ == '__main__':
 
 # Added field configuration structures and schema mapping
     
+# Engine dispose configuration
