@@ -16,16 +16,3 @@ with DAG(
     catchup=False
 ) as dag:
     pass
-
-# Task groups declarations
-    
-
-# XCom metadata pipelines
-    
-# Pool optimization configurations
-# timezone offset fixed
-# common task settings extracted
-# SLA thresholds
-
-# Bind DQ/GE tasks downstream of dbt transitions
-    
