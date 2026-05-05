@@ -16,3 +16,6 @@ with DAG(
     catchup=False
 ) as dag:
     pass
+
+# Task groups declarations
+    
