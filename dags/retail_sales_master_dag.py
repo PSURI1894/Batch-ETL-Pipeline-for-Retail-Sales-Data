@@ -22,3 +22,4 @@ with DAG(
 
 # XCom metadata pipelines
     
+# Pool optimization configurations
