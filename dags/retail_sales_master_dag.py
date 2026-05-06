@@ -19,3 +19,6 @@ with DAG(
 
 # Task groups declarations
     
+
+# XCom metadata pipelines
+    
