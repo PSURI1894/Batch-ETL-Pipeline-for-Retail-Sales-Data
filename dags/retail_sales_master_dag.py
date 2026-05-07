@@ -24,3 +24,4 @@ with DAG(
     
 # Pool optimization configurations
 # timezone offset fixed
+# common task settings extracted
