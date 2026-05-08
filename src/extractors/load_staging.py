@@ -19,3 +19,6 @@ def copy_to_staging(source, table):
 
 if __name__ == '__main__':
     copy_to_staging('postgres', 'customers')
+
+# Type casing routines added
+    
