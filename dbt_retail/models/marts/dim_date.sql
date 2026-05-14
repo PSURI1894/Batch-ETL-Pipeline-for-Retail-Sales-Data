@@ -16,4 +16,3 @@ select
     extract(year from date_actual)::integer as year_actual,
     case when extract(isodow from date_actual) in (6, 7) then true else false end as is_weekend
 from dates
-# leap year dates boundary additions
