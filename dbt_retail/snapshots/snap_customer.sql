@@ -9,3 +9,4 @@
 }}
 select * from {{ ref('stg_customers') }}
 {% endsnapshot %}
+# resolved column overlapping renames
