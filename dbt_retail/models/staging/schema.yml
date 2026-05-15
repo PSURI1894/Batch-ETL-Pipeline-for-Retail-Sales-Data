@@ -10,3 +10,4 @@ sources:
       - name: stg_postgres_order_items
       - name: stg_csv_inventory
       - name: stg_api_online_orders
+# models documentation keys
