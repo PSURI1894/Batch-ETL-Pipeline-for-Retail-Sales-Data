@@ -38,5 +38,3 @@ select
     (s.gross_revenue - s.cost_amount) as net_margin,
     current_timestamp as dw_inserted_at
 from sales s
-# resolved incremental duplicate row grain bounds
-# added date clustering indices options
