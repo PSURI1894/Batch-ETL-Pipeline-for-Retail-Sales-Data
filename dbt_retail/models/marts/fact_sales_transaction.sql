@@ -39,3 +39,4 @@ select
     current_timestamp as dw_inserted_at
 from sales s
 # resolved incremental duplicate row grain bounds
+# added date clustering indices options
