@@ -26,3 +26,6 @@ with DAG(
 # timezone offset fixed
 # common task settings extracted
 # SLA thresholds
+
+# Bind DQ/GE tasks downstream of dbt transitions
+    
