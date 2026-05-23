@@ -18,38 +18,38 @@ The pipeline follows the classic **Medallion (Bronze → Silver → Gold) Archit
 
 ```mermaid
 graph TD
-    subgraph Source Systems (OLTP & APIs)
-        oltp[(PostgreSQL OLTP - Retail DB)]
-        api[Mock FastAPI REST Orders API]
-        sftp[SFTP Watcher - Inventory CSVs]
+    subgraph "Source Systems (OLTP & APIs)"
+        oltp[("PostgreSQL OLTP - Retail DB")]
+        api["Mock FastAPI REST Orders API"]
+        sftp["SFTP Watcher - Inventory CSVs"]
     end
 
-    subgraph Orchestration & Ingestion (Airflow)
-        airflow[Apache Airflow 2.8.1]
-        ext_pg[Python PG Incremental Extractor]
-        ext_api[Python API Cursor Extractor]
-        ext_csv[Python SFTP Encoding Watcher]
+    subgraph "Orchestration & Ingestion (Airflow)"
+        airflow["Apache Airflow 2.8.1"]
+        ext_pg["Python PG Incremental Extractor"]
+        ext_api["Python API Cursor Extractor"]
+        ext_csv["Python SFTP Encoding Watcher"]
     end
 
-    subgraph Data Lake Landing (Bronze)
-        minio[(MinIO S3-Compatible Bucket)]
+    subgraph "Data Lake Landing (Bronze)"
+        minio[("MinIO S3-Compatible Bucket")]
     end
 
-    subgraph Conformation & Staging (Silver)
-        silver[PostgreSQL Warehouse - 'staging' schema]
-        dedup[Analytical Deduplication Engine]
-        quarantine[Data Quarantine Zone]
+    subgraph "Conformation & Staging (Silver)"
+        silver["PostgreSQL Warehouse - 'staging' schema"]
+        dedup["Analytical Deduplication Engine"]
+        quarantine["Data Quarantine Zone"]
     end
 
-    subgraph Transformations & Analytics (Gold)
-        dbt[dbt-core 1.7.4]
-        scd2[SCD Type 2 Snapshots]
-        star[(PostgreSQL Warehouse - 'public' schema)]
+    subgraph "Transformations & Analytics (Gold)"
+        dbt["dbt-core 1.7.4"]
+        scd2["SCD Type 2 Snapshots"]
+        star[("PostgreSQL Warehouse - 'public' schema")]
     end
 
-    subgraph Quality Assurance & BI
-        ge[Great Expectations Suites]
-        metabase[Metabase / Superset Dashboards]
+    subgraph "Quality Assurance & BI"
+        ge["Great Expectations Suites"]
+        metabase["Metabase / Superset Dashboards"]
     end
 
     %% Ingestion Flow
@@ -61,7 +61,7 @@ graph TD
     minio --> silver --> dedup --> dbt
     quarantine -.->|Isolates bad schemas| silver
     
-    %% analytical transformations
+    %% Analytical Transformations
     dbt --> scd2 --> star
     star --> ge --> metabase
 
